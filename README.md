@@ -1,8 +1,8 @@
 # Philozophers
 
-[Project PDF](https://github.com/fica99/Philozophers/blob/main/en.subject.pdf)
+[Project PDF](https://github.com/ficarolls/Philozophers/blob/main/en.subject.pdf)
 
-[Subject description](https://github.com/fica99/Philozophers/wiki/Subject)
+[Subject description](https://github.com/ficarolls/Philozophers/wiki/Subject)
 
 -----
 
